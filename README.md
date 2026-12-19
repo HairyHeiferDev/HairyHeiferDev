@@ -11,5 +11,4 @@ Software Engineering Technology student at Conestoga College in Ontario, Canada 
 ## Projects
 
 - **[homelab-dashboard](https://github.com/HairyHeiferDev/homelab-dashboard)** — Full-stack dashboard for my home server: FastAPI backend with WebSocket terminal, React frontend, live system metrics, and Docker container monitoring.
-- **[Projects-](https://github.com/HairyHeiferDev/Projects-)** — Personal projects, including a movie tracker and a fitness database app.
-- **[Assignments-2026](https://github.com/HairyHeiferDev/Assignments-2026)** — Conestoga coursework, organized by course code.
+- **[Projects](https://github.com/HairyHeiferDev/Projects)** — Personal projects, including a movie tracker and a fitness database app.
