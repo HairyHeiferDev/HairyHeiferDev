@@ -1,6 +1,6 @@
 # Josh Harvey
 
-**Software Engineering Technology student at Conestoga College** (Ontario, Canada) — expected graduation January 2028.
+**Software Engineering Technology student at Conestoga College** (Ontario, Canada).
 
 I'm looking for software intern, co-op, and student roles, and entry-level IT support roles, for Winter and Summer 2027.
 
