@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Josh Harvey
 
-<!--
-**HairyHeiferDev/HairyHeiferDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering Technology student at Conestoga College in Ontario, Canada (expected graduation January 2028). I'm looking for a software development internship or co-op for Winter or Summer 2027.
 
-Here are some ideas to get you started:
+## What I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** Python, Java, C++, JavaScript, SQL
+- **Tools:** Git, Linux, Docker
+- **Currently building with:** FastAPI, React, Vite
+
+## Projects
+
+- **[homelab-dashboard](https://github.com/HairyHeiferDev/homelab-dashboard)** — Full-stack dashboard for my home server: FastAPI backend with WebSocket terminal, React frontend, live system metrics, and Docker container monitoring.
+- **[Projects-](https://github.com/HairyHeiferDev/Projects-)** — Personal projects, including a movie tracker and a fitness database app.
+- **[Assignments-2026](https://github.com/HairyHeiferDev/Assignments-2026)** — Conestoga coursework, organized by course code.
